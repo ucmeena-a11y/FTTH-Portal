@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FTTH for Your Village — Register Interest</title>
+<meta name="description" content="Bring high-speed fiber internet (FTTH) to your village. Register your interest and local partners will contact you to install affordable broadband."/>
+<style>
+  :root{
+    --accent:#0b6b4f;
+    --muted:#666;
+    --bg:#f7fbf9;
+    --card:#fff;
+    --maxw:980px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#111;line-height:1.45}
+  .container{max-width:var(--maxw);margin:0 auto;padding:18px}
+  header{display:flex;align-items:center;gap:12px;padding:12px 0}
+  .brand{display:flex;flex-direction:column}
+  .logo{width:56px;height:56px;background:linear-gradient(135deg,#0b6b4f,#059669);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+  h1{margin:6px 0 6px;font-size:20px}
+  .sub{color:var(--muted);font-size:14px}
+  .hero{background:linear-gradient(180deg, rgba(11,107,79,0.06), transparent);padding:16px;border-radius:10px;margin-top:12px;display:grid;gap:12px}
+  .hero-grid{display:flex;gap:12px;align-items:center}
+  .hero-text{flex:1}
+  .cta-row{display:flex;gap:8px;flex-wrap:wrap}
+  .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;border:0;font-weight:600;cursor:pointer;text-decoration:none}
+  .btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 1px 6px rgba(10,10,10,0.04)}
+  .grid-2{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:820px){ .grid-2{grid-template-columns:1fr 420px} h1{font-size:26px} }
+  ul.benefit{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0;margin:0;list-style:none}
+  ul.benefit li{background:#fff;padding:8px;border-radius:8px;font-size:14px}
+  form label{display:block;font-size:13px;margin:8px 0 4px}
+  input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;font-size:15px}
+  .small{font-size:13px;color:var(--muted)}
+  .plans{display:flex;gap:8px;overflow:auto;padding-bottom:6px}
+  .plan{min-width:180px;padding:12px;border-radius:10px;border:1px solid #e6f0ea;background:#fff}
+  .plan h3{margin:0 0 6px;font-size:16px}
+  footer{margin-top:18px;padding:18px 0;color:var(--muted);font-size:13px;text-align:center}
+  .faq dt{font-weight:700;margin-top:10px}
+  .badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .badge{background:#fff;padding:8px;border-radius:8px;border:1px solid #eaeaea;font-size:13px}
+  a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:3px solid rgba(11,107,79,0.15);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="container" role="main">
+  <header aria-label="Site header">
+    <div class="logo" aria-hidden="true">FT</div>
+    <div class="brand">
+      <strong>Fiber for Villages</strong>
+      <div class="sub">Affordable FTTH connections — sign up now</div>
+    </div>
+  </header>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-h">Fast internet for your home and village</h1>
+        <p class="sub">Education, telemedicine, online banking — bring fiber to your village. No complex steps. Local installer visits you.</p>
+        <div class="cta-row" aria-hidden="false">
+          <a href="#signup" class="btn">Register Interest (Free)</a>
+          <a href="#how" class="btn secondary">How it works</a>
+        </div>
+        <div class="badge-row" aria-hidden="true" style="margin-top:10px">
+          <div class="badge">Govt Scheme: Udyemi / VillageConnect</div>
+          <div class="badge">Lowest tariff plans</div>
+        </div>
+      </div>
+      <div class="card" aria-hidden="false" style="min-width:180px">
+        <strong>Quick benefits</strong>
+        <ul style="padding-left:16px;margin-top:8px;color:var(--muted)">
+          <li>Up to 100 Mbps shared</li>
+          <li>Installation by local partner</li>
+          <li>Affordable monthly plans</li>
+        </ul>
+        <div style="margin-top:12px">
+          <a href="#signup" class="btn" style="display:inline-block">Sign up now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="grid-2" style="margin-top:12px;gap:12px">
+    <div>
+      <div class="card">
+        <h2 style="margin-top:0">Why FTTH matters for villages</h2>
+        <ul class="benefit" role="list">
+          <li><strong>Education:</strong><br/>Online classes, exams</li>
+          <li><strong>Health:</strong><br/>Telemedicine & health info</li>
+          <li><strong>Livelihood:</strong><br/>E-commerce & job search</li>
+          <li><strong>Govt services:</strong><br/>E-forms, payments</li>
+        </ul>
+      </div>
+      <div class="card" style="margin-top:12px" id="how" aria-labelledby="how-h">
+        <h2 id="how-h">How it works</h2>
+        <ol style="padding-left:18px;margin:0">
+          <li>Register interest — short form below.</li>
+          <li>Local field team visits to check fiber availability.</li>
+          <li>Installation scheduled (free/paid options) and activation.</li>
+        </ol>
+        <p class="small" style="margin-top:8px">Local entrepreneurs (Udyemi) help with installation and after-sale support.</p>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h2>Plans (example)</h2>
+        <div class="plans" role="list" aria-label="plans">
+          <div class="plan" role="listitem">
+            <h3>Basic</h3>
+            <div>10 Mbps</div>
+            <div style="font-weight:700;margin-top:8px">₹299 / month</div>
+            <div class="small">Good for study & browsing</div>
+          </div>
+          <div class="plan" role="listitem">
+            <h3>Standard</h3>
+            <div>50 Mbps</div>
+            <div style="font-weight:700;margin-top:8px">₹599 / month</div>
+            <div class="small">Family with multiple users</div>
+          </div>
+          <div class="plan" role="listitem">
+            <h3>Pro</h3>
+            <div>100 Mbps</div>
+            <div style="font-weight:700;margin-top:8px">₹999 / month</div>
+            <div class="small">Small business & heavy users</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="card" id="signup" aria-labelledby="signup-h">
+      <h2 id="signup-h">Register Your Interest</h2>
+      <p class="small">Fill this quick form and our local partner will contact you. Your data will be used only to provide service.</p>
+      <form id="leadForm" autocomplete="on" onsubmit="handleSubmit(event)" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="e.g., Ram Kumar" />
+        <label for="phone">Mobile Number</label>
+        <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" required placeholder="10-digit mobile" />
+        <label for="village">Village / Town</label>
+        <input id="village" name="village" type="text" required placeholder="e.g., Reni" />
+        <label for="pincode">Pin code</label>
+        <input id="pincode" name="pincode" type="text" pattern="[0-9]{6}" required placeholder="6-digit pin code" />
+        <label for="plan">Interested plan</label>
+        <select id="plan" name="plan">
+          <option value="basic">Basic — ₹299</option>
+          <option value="standard">Standard — ₹599</option>
+          <option value="pro">Pro — ₹999</option>
+        </select>
+        <label for="remarks">Remarks (optional)</label>
+        <textarea id="remarks" name="remarks" rows="3" placeholder="Best time to call or any notes"></textarea>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button class="btn" type="submit">Submit</button>
+          <button type="button" class="btn secondary" onclick="prefillTest()">Demo</button>
+        </div>
+        <p id="formMsg" class="small" style="margin-top:8px;color:var(--muted)"></p>
+      </form>
+      <hr style="margin:12px 0" />
+      <div class="small"><strong>Helpline:</strong> 1800-XXX-XXXX</div>
+      <div class="small">Local installer will visit to verify location and charges.</div>
+    </aside>
+  </section>
+  <section style="margin-top:12px">
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+      <dl class="faq" role="list">
+        <dt>How much does installation cost?</dt>
+        <dd class="small">Installation is often subsidized via govt schemes or offered by local partners. Final cost depends on distance from fiber junction.</dd>
+        <dt>How long does it take to install?</dt>
+        <dd class="small">Typically 3–14 days after verification, depending on local availability.</dd>
+        <dt>Will I get router at home?</dt>
+        <dd class="small">Most plans include a basic Wi-Fi router; premium routers may have extra charges.</dd>
+      </dl>
+    </div>
+  </section>
+  <section style="margin-top:12px">
+    <div class="card" style="display:flex;flex-direction:column;align-items:center;gap:8px">
+      <div class="small">Partners</div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+        <div class="badge">Local Udyemi</div>
+        <div class="badge">State Govt</div>
+        <div class="badge">BSNL / Partner</div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div>© <span id="year"></span> Fiber for Villages — For queries email: support@example.org</div>
+  </footer>
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function handleSubmit(e){
+    e.preventDefault();
+    const form = e.target;
+    const msg = document.getElementById('formMsg');
+    const phone = form.phone.value.trim();
+    if(!/^[0-9]{10}$/.test(phone)){
+      msg.textContent = 'Please enter a valid 10-digit mobile number.';
+      return;
+    }
+    const lead = {
+      name: form.name.value.trim(),
+      phone: phone,
+      village: form.village.value.trim(),
+      pincode: form.pincode.value.trim(),
+      plan: form.plan.value,
+      remarks: form.remarks.value.trim(),
+      submittedAt: new Date().toISOString()
+    };
+    console.log('Lead submitted:', lead);
+    msg.style.color = 'green';
+    msg.textContent = 'Thank you! A local partner will contact you soon.';
+    form.reset();
+    if(window.dataLayer){ window.dataLayer.push({event:'lead_submitted',lead}); }
+  }
+  function prefillTest(){
+    const f = document.getElementById('leadForm');
+    f.name.value = 'Ram Kumar';
+    f.phone.value = '9876543210';
+    f.village.value = 'Reni';
+    f.pincode.value = '335021';
+    f.plan.value = 'standard';
+    f.remarks.value = 'Call after 4 PM';
+  }
+</script>
+</body>
+</html>
